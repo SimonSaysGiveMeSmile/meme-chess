@@ -1,0 +1,21 @@
+# Meme Chess
+
+> Meme Chess is a browser chess game built with Next.js where you play White against an Anthropic Claude model playing Black. You bring your own Anthropic API key, pick the model (Claude Haiku up to Claude Opus), and choose from ten meme-styled board themes. A server route sends the position as FEN to the Claude Messages API and gets back the next move in algebraic notation.
+
+- Kind: web chess game, human vs LLM (Claude) opponent
+- Stack: Next.js (App Router), React, TypeScript, Tailwind CSS, chess.js, react-chessboard
+- Live: https://meme-chess-flax.vercel.app
+- Run locally: `npm install && npm run dev` (http://localhost:3000)
+
+## Docs
+
+- [README](https://github.com/SimonSaysGiveMeSmile/meme-chess/blob/main/README.md): overview, features, setup
+- [Game component](https://github.com/SimonSaysGiveMeSmile/meme-chess/blob/main/src/components/GameApp.tsx): board, clocks, game loop
+- [AI move API route](https://github.com/SimonSaysGiveMeSmile/meme-chess/blob/main/src/app/api/ai-move/route.ts): asks Claude for the next move
+- [Model list](https://github.com/SimonSaysGiveMeSmile/meme-chess/blob/main/src/lib/models.ts): selectable Claude models
+
+## Optional
+
+- [Board themes](https://github.com/SimonSaysGiveMeSmile/meme-chess/blob/main/src/lib/themes.ts)
+- [Settings panel](https://github.com/SimonSaysGiveMeSmile/meme-chess/blob/main/src/components/SettingsPanel.tsx)
+- [package.json](https://github.com/SimonSaysGiveMeSmile/meme-chess/blob/main/package.json)
